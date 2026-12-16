@@ -1,0 +1,11 @@
+Feature,Importance,Std
+infrastructure_age,0.1138837209302325,0.053801552811334
+inspection_season,0.11038372093023252,0.023933105461829533
+surface_debris,0.08051162790697675,0.02727210006325997
+asset_density,0.022953488372092944,0.020133256715195863
+vibration_exposure,0.0,0.0
+material_flexibility,0.0,0.0
+inspection_window,0.0,0.0
+recent_precipitation,0.0,0.0
+moisture_stress,0.0,0.0
+structural_mass_ratio,-0.0004534883720930527,0.001079518250826245
